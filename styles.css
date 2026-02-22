@@ -1,0 +1,62 @@
+img{
+width: 300px;
+height: 200px;
+flex-wrap: wrap;
+margin :10px;
+/* border: 1px; */
+border-radius: 25px;
+}
+.bordarOfTheProject{
+margin: 10px;
+width: 320;
+padding: 3px;
+background-color: rgb(235, 242, 250);
+border: 2px solid  rgb(210, 227, 252);
+flex-wrap: wrap;
+
+ border-radius: 25px;   
+}
+h3{
+font-size: 25px;
+font-weight: bold;
+margin: 7px;
+/* border: 1px; */
+font-family: Arial, Helvetica, sans-serif;
+
+}
+.facts{
+font-style: italic;
+margin: 2px;
+padding: 7px;
+  font-family:Arial,Helvetica,sans-serif;
+/* border: 1px; */
+}
+.lowerBox{
+border:1px solid   rgb(171, 175, 182);
+width: 298px;
+margin :10px;
+border-radius: 25px;
+flex-wrap: wrap;
+  
+}
+ul{
+
+    list-style: none;
+margin: 2px;
+padding: 7px;
+font-family:Arial,Helvetica,sans-serif;
+/* border: 1px; */
+
+}
+.labelsOful{
+font-weight: bold;
+font-family: Arial, Helvetica, sans-serif;
+
+
+}
+.theParagraph{
+font-family: Arial, Helvetica, sans-serif;
+margin: 2px;
+padding: 7px;
+/* border: 1px; */
+}
